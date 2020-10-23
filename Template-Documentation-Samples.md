@@ -5,3 +5,5 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc rutrum blandit ris
 | Template 1 | Template 2 | Template 3 | Template 4 |
 --- | --- | --- | ---
 | Lorem ipsum dolor sit amet | consectetur adipiscing elit | Nunc rutrum blandit risus | Praesent consectetur felis ipsum  |
+
+![image](https://github.com/LordKyky/Template-Documentation/blob/main/parrot.jpg)
