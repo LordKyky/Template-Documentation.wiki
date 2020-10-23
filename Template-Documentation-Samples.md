@@ -7,4 +7,4 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc rutrum blandit ris
 | Lorem ipsum dolor sit amet | consectetur adipiscing elit | Nunc rutrum blandit risus | Praesent consectetur felis ipsum  |
 
 ![image](https://github.com/LordKyky/Template-Documentation/blob/main/parrot.jpg)
-[Template@gmail.com](mailtoTemplate@gmail.com)
+[Template@gmail.com](mailto:Template@gmail.com)
