@@ -9,7 +9,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc rutrum blandit ris
 ![image](https://github.com/LordKyky/Template-Documentation/blob/main/parrot.jpg)
 [Template@gmail.com](mailto:Template@gmail.com)
 
-####Table of Contents
+# Table of Contents
 
 1.[Template Topic Title](#Template-title)
 
