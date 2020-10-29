@@ -10,7 +10,5 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc rutrum blandit ris
 [Template@gmail.com](mailto:Template@gmail.com)
 
 # Table of Contents
-
 1.[Template Topic Title](#Template-title)
-
 2.[Template Topic Subtitle](#Subtitle)
