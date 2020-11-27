@@ -3,19 +3,20 @@
 _This section will provide a brief explanation on how to create a new document in Excel._
 
 ### Prerequisites
-_To be able to to this first you have to have Excel open and have written your document._
+
+1. You have Excel installed.
+1. You have Excel open.
 
 ### Steps
 
-1. Click on the file tab. 
-2. Click on the save button.
-3. Click on browse and go to the save destination
-4. Name the document
-5. Click on save.
+1. Click on the File tab. 
+2. Click on the New button.
+3. Pick a template and click on it.
+4. If preview is shown click on Create.
 
 ### Result
 
-_In the end you will have saved the document in the given destination and can open it in the future._
+_In the end Excel will have opened a new window with the chosen template applied to it._
 
 ### Example
 
