@@ -1,6 +1,6 @@
 ### Summary
 
-_This section will provide a brief explanation on how to create a new document in Excel._
+_This section provides a brief explanation on how to create a new document in Excel._
 
 ### Prerequisites
 
@@ -16,7 +16,7 @@ _This section will provide a brief explanation on how to create a new document i
 
 ### Result
 
-_In the end Excel will have opened a new window with the chosen template applied to it._
+_Excel opens a new window with the chosen template applied to it._
 
 ### Example
 
