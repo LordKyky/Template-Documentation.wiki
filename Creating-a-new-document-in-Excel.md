@@ -7,11 +7,11 @@ _To be able to to this first you have to have Excel open and have written your d
 
 ### Steps
 
-_1. Click on the file tab. 
- 2. Click on the save button.
- 3. Click on browse and go to the save destination
- 4. Name the document
- 5. Click on save._
+1. Click on the file tab. 
+2. Click on the save button.
+3. Click on browse and go to the save destination
+4. Name the document
+5. Click on save.
 
 ### Result
 
