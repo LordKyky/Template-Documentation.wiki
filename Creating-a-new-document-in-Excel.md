@@ -20,6 +20,6 @@ _Excel opens a new window with the chosen template applied to it._
 
 ### Example
 
-1. Step 1:
+#### Step 1:
 
 ![step 1](https://github.com/LordKyky/Template-Documentation/blob/main/excel%20steps/step%201.png)
