@@ -5,7 +5,7 @@ _This section provides a brief explanation on how to create a new document in Ex
 ### Prerequisites
 
 1. You have Excel installed.
-1. You have Excel open.
+2. You have Excel open.
 
 ### Steps
 
@@ -20,4 +20,5 @@ _Excel opens a new window with the chosen template applied to it._
 
 ### Example
 
-_test_
+1. Step 1:
+![step 1](https://github.com/LordKyky/Template-Documentation/blob/main/excel%20steps/step%201.png)
