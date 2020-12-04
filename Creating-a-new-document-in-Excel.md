@@ -20,18 +20,4 @@ _Excel opens a new window with the chosen template applied to it._
 
 ### Example
 
-#### Step 1:
-
-![step 1](https://github.com/LordKyky/Template-Documentation/blob/main/excel%20steps/step%201.png)
-
-#### Step 2:
-
-![step 2](https://github.com/LordKyky/Template-Documentation/blob/main/excel%20steps/step%202.png)
-
-#### Step 3:
-
-![step 3](https://github.com/LordKyky/Template-Documentation/blob/main/excel%20steps/step%203.png)
-
-#### Step 4:
-
-![step 4](https://github.com/LordKyky/Template-Documentation/blob/main/excel%20steps/step%204.png)
+![example](https://github.com/LordKyky/Template-Documentation/blob/main/excel%20steps/example.PNG)
